@@ -1,0 +1,301 @@
+﻿ID Pedido,Data Compra,Mês Compra,UF,Região,Categoria,Transportadora,Valor Pedido (R$),Valor Frete (R$),Prazo Estimado (Dias),Dias Reais Entrega,Diferença Dias (Atraso),Status Entrega,Nota Satisfação (1-5),Recompra 90 Dias
+PED-20250001,2025-01-13,2025-01,RJ,Sudeste,Informática,Correios PAC,79.62,12.0,9,7,-2,No Prazo,5,Sim
+PED-20250002,2025-02-14,2025-02,SP,Sudeste,Informática,Total Express,201.8,14.68,4,6,2,Atrasado,1,Não
+PED-20250003,2025-04-12,2025-04,MG,Sudeste,Eletrônicos,Total Express,112.44,12.0,4,3,-1,No Prazo,5,Sim
+PED-20250004,2025-08-05,2025-08,SP,Sudeste,Automotivo,Correios SEDEX,116.59,12.0,3,1,-2,No Prazo,5,Sim
+PED-20250005,2025-02-19,2025-02,RJ,Sudeste,Eletrônicos,Jadlog,278.85,26.85,6,5,-1,No Prazo,5,Não
+PED-20250006,2025-07-13,2025-07,SP,Sudeste,Beleza & Saúde,Correios PAC,60.92,12.0,4,3,-1,No Prazo,5,Não
+PED-20250007,2025-05-29,2025-05,RJ,Sudeste,Eletrônicos,Correios SEDEX,108.94,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250008,2025-03-25,2025-03,MG,Sudeste,Automotivo,Loggi Express,241.9,22.27,3,2,-1,No Prazo,5,Não
+PED-20250009,2025-11-22,2025-11,MG,Sudeste,Eletrônicos,Total Express,111.03,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250010,2025-04-23,2025-04,RS,Sul,Informática,Total Express,303.64,27.77,5,2,-3,No Prazo,5,Sim
+PED-20250011,2025-05-18,2025-05,SP,Sudeste,Moda & Acessórios,Jadlog,115.95,12.0,4,3,-1,No Prazo,4,Sim
+PED-20250012,2025-03-15,2025-03,SP,Sudeste,Informática,Jadlog,163.43,15.34,6,5,-1,No Prazo,5,Sim
+PED-20250013,2025-07-05,2025-07,SP,Sudeste,Beleza & Saúde,Jadlog,998.15,84.22,5,3,-2,No Prazo,5,Sim
+PED-20250014,2025-03-20,2025-03,DF,Centro-Oeste,Eletrônicos,Correios PAC,356.33,50.87,13,20,7,Atrasado,1,Não
+PED-20250015,2025-09-28,2025-09,GO,Centro-Oeste,Beleza & Saúde,Jadlog,189.07,28.02,10,7,-3,No Prazo,4,Sim
+PED-20250016,2025-11-25,2025-11,SP,Sudeste,Beleza & Saúde,Loggi Express,290.95,20.46,3,10,7,Atrasado,2,Sim
+PED-20250017,2025-09-14,2025-09,SP,Sudeste,Informática,Loggi Express,85.12,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250018,2025-11-08,2025-11,BA,Nordeste,Informática,Total Express,58.61,12.0,9,12,3,Atrasado,3,Não
+PED-20250019,2025-11-03,2025-11,SP,Sudeste,Beleza & Saúde,Correios PAC,78.66,12.0,6,3,-3,No Prazo,4,Não
+PED-20250020,2025-05-03,2025-05,SP,Sudeste,Automotivo,Loggi Express,179.0,12.07,2,1,-1,No Prazo,3,Não
+PED-20250021,2025-03-06,2025-03,SC,Sul,Eletrônicos,Total Express,239.46,22.33,4,2,-2,No Prazo,4,Não
+PED-20250022,2025-10-04,2025-10,SC,Sul,Esporte & Lazer,Correios SEDEX,292.08,37.9,4,4,0,No Prazo,5,Sim
+PED-20250023,2025-08-20,2025-08,RJ,Sudeste,Esporte & Lazer,Total Express,61.54,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250024,2025-04-23,2025-04,SP,Sudeste,Casa & Decoração,Total Express,335.21,24.52,2,3,1,Atrasado,3,Não
+PED-20250025,2025-02-06,2025-02,PR,Sul,Automotivo,Loggi Express,282.2,25.6,4,4,0,No Prazo,5,Sim
+PED-20250026,2025-08-31,2025-08,SP,Sudeste,Beleza & Saúde,Total Express,198.89,14.24,2,2,0,No Prazo,5,Sim
+PED-20250027,2025-08-05,2025-08,SC,Sul,Esporte & Lazer,Loggi Express,433.56,49.28,6,3,-3,No Prazo,5,Não
+PED-20250028,2025-07-26,2025-07,MG,Sudeste,Eletrônicos,Correios PAC,204.35,15.11,9,6,-3,No Prazo,5,Sim
+PED-20250029,2025-08-05,2025-08,SP,Sudeste,Esporte & Lazer,Correios SEDEX,65.22,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250030,2025-02-20,2025-02,CE,Nordeste,Automotivo,Total Express,322.99,66.38,8,5,-3,No Prazo,5,Não
+PED-20250031,2025-03-27,2025-03,RJ,Sudeste,Automotivo,Correios SEDEX,98.2,12.0,4,2,-2,No Prazo,5,Não
+PED-20250032,2025-01-02,2025-01,SP,Sudeste,Casa & Decoração,Jadlog,265.98,20.06,7,7,0,No Prazo,5,Não
+PED-20250033,2025-09-07,2025-09,GO,Centro-Oeste,Informática,Total Express,227.23,37.94,6,10,4,Atrasado,1,Não
+PED-20250034,2025-06-10,2025-06,BA,Nordeste,Beleza & Saúde,Correios PAC,348.22,58.58,11,19,8,Atrasado,2,Não
+PED-20250035,2025-09-18,2025-09,CE,Nordeste,Casa & Decoração,Correios PAC,400.1,70.26,11,8,-3,No Prazo,4,Sim
+PED-20250036,2025-03-03,2025-03,SP,Sudeste,Casa & Decoração,Jadlog,183.85,16.32,8,5,-3,No Prazo,5,Sim
+PED-20250037,2025-09-25,2025-09,SP,Sudeste,Beleza & Saúde,Total Express,375.38,34.08,3,1,-2,No Prazo,4,Sim
+PED-20250038,2025-03-09,2025-03,SP,Sudeste,Moda & Acessórios,Jadlog,135.67,12.0,9,9,0,No Prazo,5,Não
+PED-20250039,2025-08-23,2025-08,RJ,Sudeste,Eletrônicos,Correios PAC,126.84,12.0,8,5,-3,No Prazo,5,Sim
+PED-20250040,2025-06-28,2025-06,GO,Centro-Oeste,Moda & Acessórios,Correios SEDEX,135.92,16.65,5,4,-1,No Prazo,5,Sim
+PED-20250041,2025-11-10,2025-11,MG,Sudeste,Beleza & Saúde,Loggi Express,88.86,12.0,2,1,-1,No Prazo,3,Sim
+PED-20250042,2025-03-01,2025-03,DF,Centro-Oeste,Casa & Decoração,Loggi Express,408.53,49.72,5,3,-2,No Prazo,5,Sim
+PED-20250043,2025-04-15,2025-04,RJ,Sudeste,Informática,Loggi Express,81.68,12.0,3,2,-1,No Prazo,5,Não
+PED-20250044,2025-05-22,2025-05,MG,Sudeste,Eletrônicos,Jadlog,86.04,12.0,4,7,3,Atrasado,3,Não
+PED-20250045,2025-10-10,2025-10,SP,Sudeste,Informática,Jadlog,223.75,15.32,9,6,-3,No Prazo,5,Não
+PED-20250046,2025-10-07,2025-10,SP,Sudeste,Informática,Correios SEDEX,138.61,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250047,2025-07-03,2025-07,PA,Norte,Moda & Acessórios,Correios PAC,270.09,58.04,16,13,-3,No Prazo,4,Sim
+PED-20250048,2025-11-14,2025-11,SP,Sudeste,Automotivo,Jadlog,77.68,12.0,9,7,-2,No Prazo,4,Não
+PED-20250049,2025-07-31,2025-07,RJ,Sudeste,Automotivo,Correios SEDEX,408.86,38.96,2,1,-1,No Prazo,5,Sim
+PED-20250050,2025-05-17,2025-05,SP,Sudeste,Informática,Correios SEDEX,405.46,32.15,2,1,-1,No Prazo,4,Sim
+PED-20250051,2025-04-13,2025-04,SP,Sudeste,Esporte & Lazer,Correios SEDEX,497.35,36.27,4,2,-2,No Prazo,5,Sim
+PED-20250052,2025-05-23,2025-05,MG,Sudeste,Esporte & Lazer,Loggi Express,289.41,22.59,2,1,-1,No Prazo,5,Sim
+PED-20250053,2025-06-19,2025-06,RS,Sul,Informática,Total Express,232.44,20.67,3,8,5,Atrasado,1,Não
+PED-20250054,2025-02-25,2025-02,GO,Centro-Oeste,Moda & Acessórios,Correios PAC,90.51,12.0,12,11,-1,No Prazo,5,Não
+PED-20250055,2025-10-23,2025-10,SP,Sudeste,Eletrônicos,Jadlog,130.08,12.0,5,5,0,No Prazo,5,Não
+PED-20250056,2025-07-06,2025-07,BA,Nordeste,Beleza & Saúde,Correios SEDEX,235.45,41.88,11,17,6,Atrasado,1,Não
+PED-20250057,2025-09-17,2025-09,MG,Sudeste,Eletrônicos,Loggi Express,132.83,12.0,3,2,-1,No Prazo,4,Sim
+PED-20250058,2025-08-04,2025-08,CE,Nordeste,Casa & Decoração,Correios SEDEX,143.48,25.43,11,9,-2,No Prazo,5,Sim
+PED-20250059,2025-06-05,2025-06,SP,Sudeste,Beleza & Saúde,Correios PAC,381.69,33.69,6,16,10,Atrasado,1,Não
+PED-20250060,2025-04-20,2025-04,PE,Nordeste,Esporte & Lazer,Jadlog,93.35,16.87,15,13,-2,No Prazo,4,Sim
+PED-20250061,2025-06-21,2025-06,RS,Sul,Informática,Total Express,190.01,21.59,3,1,-2,No Prazo,5,Sim
+PED-20250062,2025-01-13,2025-01,SP,Sudeste,Casa & Decoração,Correios SEDEX,284.52,25.17,2,2,0,No Prazo,5,Não
+PED-20250063,2025-11-19,2025-11,SP,Sudeste,Esporte & Lazer,Jadlog,183.76,15.39,8,8,0,No Prazo,5,Sim
+PED-20250064,2025-02-24,2025-02,RS,Sul,Informática,Correios PAC,74.37,12.0,9,18,9,Atrasado,2,Não
+PED-20250065,2025-08-22,2025-08,PR,Sul,Automotivo,Correios PAC,100.66,12.83,7,6,-1,No Prazo,4,Não
+PED-20250066,2025-08-07,2025-08,RS,Sul,Beleza & Saúde,Total Express,78.67,12.0,6,6,0,No Prazo,4,Não
+PED-20250067,2025-09-24,2025-09,RS,Sul,Automotivo,Loggi Express,93.32,12.0,6,5,-1,No Prazo,5,Não
+PED-20250068,2025-06-21,2025-06,SP,Sudeste,Casa & Decoração,Loggi Express,180.33,12.54,3,1,-2,No Prazo,5,Sim
+PED-20250069,2025-04-20,2025-04,AM,Norte,Informática,Correios SEDEX,290.36,68.43,12,18,6,Atrasado,1,Não
+PED-20250070,2025-07-19,2025-07,SC,Sul,Casa & Decoração,Jadlog,140.37,17.24,10,7,-3,No Prazo,5,Não
+PED-20250071,2025-01-04,2025-01,MG,Sudeste,Esporte & Lazer,Jadlog,65.75,12.0,6,6,0,No Prazo,4,Não
+PED-20250072,2025-10-07,2025-10,SP,Sudeste,Esporte & Lazer,Total Express,160.38,13.06,2,1,-1,No Prazo,5,Sim
+PED-20250073,2025-03-26,2025-03,RS,Sul,Moda & Acessórios,Jadlog,151.31,18.97,9,6,-3,No Prazo,3,Não
+PED-20250074,2025-02-12,2025-02,DF,Centro-Oeste,Informática,Correios PAC,265.4,30.74,13,13,0,No Prazo,4,Sim
+PED-20250075,2025-08-21,2025-08,SP,Sudeste,Moda & Acessórios,Correios SEDEX,323.64,24.32,3,3,0,No Prazo,5,Não
+PED-20250076,2025-02-11,2025-02,SP,Sudeste,Esporte & Lazer,Loggi Express,131.32,12.0,4,13,9,Atrasado,1,Não
+PED-20250077,2025-01-21,2025-01,GO,Centro-Oeste,Casa & Decoração,Correios PAC,247.04,39.17,8,6,-2,No Prazo,5,Sim
+PED-20250078,2025-08-31,2025-08,MG,Sudeste,Casa & Decoração,Correios SEDEX,515.9,42.61,2,1,-1,No Prazo,3,Não
+PED-20250079,2025-11-07,2025-11,SP,Sudeste,Moda & Acessórios,Correios SEDEX,326.14,33.46,2,1,-1,No Prazo,4,Sim
+PED-20250080,2025-10-22,2025-10,PR,Sul,Eletrônicos,Loggi Express,169.59,14.21,6,4,-2,No Prazo,5,Não
+PED-20250081,2025-02-22,2025-02,RJ,Sudeste,Informática,Correios SEDEX,295.4,28.31,3,1,-2,No Prazo,4,Sim
+PED-20250082,2025-09-30,2025-09,PE,Nordeste,Eletrônicos,Loggi Express,110.77,18.66,11,8,-3,No Prazo,4,Sim
+PED-20250083,2025-09-08,2025-09,MG,Sudeste,Automotivo,Jadlog,417.5,37.33,4,3,-1,No Prazo,5,Não
+PED-20250084,2025-08-11,2025-08,PR,Sul,Informática,Correios SEDEX,164.8,18.26,4,3,-1,No Prazo,4,Não
+PED-20250085,2025-08-27,2025-08,CE,Nordeste,Automotivo,Jadlog,77.54,12.0,14,13,-1,No Prazo,5,Sim
+PED-20250086,2025-08-19,2025-08,MG,Sudeste,Eletrônicos,Loggi Express,61.84,12.0,2,2,0,No Prazo,5,Sim
+PED-20250087,2025-09-07,2025-09,RJ,Sudeste,Moda & Acessórios,Correios SEDEX,51.29,12.0,2,1,-1,No Prazo,5,Não
+PED-20250088,2025-10-12,2025-10,SP,Sudeste,Informática,Loggi Express,206.9,13.95,2,1,-1,No Prazo,5,Não
+PED-20250089,2025-05-04,2025-05,BA,Nordeste,Esporte & Lazer,Total Express,91.79,15.04,11,11,0,No Prazo,5,Sim
+PED-20250090,2025-07-27,2025-07,SC,Sul,Moda & Acessórios,Correios SEDEX,131.94,13.68,4,3,-1,No Prazo,5,Sim
+PED-20250091,2025-06-19,2025-06,RS,Sul,Esporte & Lazer,Total Express,775.01,73.88,5,4,-1,No Prazo,5,Sim
+PED-20250092,2025-06-11,2025-06,PR,Sul,Informática,Correios SEDEX,543.6,48.69,3,1,-2,No Prazo,3,Não
+PED-20250093,2025-09-26,2025-09,MG,Sudeste,Moda & Acessórios,Total Express,324.15,24.59,3,1,-2,No Prazo,5,Sim
+PED-20250094,2025-10-01,2025-10,RJ,Sudeste,Moda & Acessórios,Correios PAC,109.01,12.0,5,2,-3,No Prazo,5,Não
+PED-20250095,2025-02-22,2025-02,SP,Sudeste,Casa & Decoração,Jadlog,99.32,12.0,4,4,0,No Prazo,5,Sim
+PED-20250096,2025-09-02,2025-09,SP,Sudeste,Eletrônicos,Loggi Express,482.92,40.41,2,2,0,No Prazo,5,Sim
+PED-20250097,2025-03-19,2025-03,MG,Sudeste,Informática,Correios PAC,303.23,20.44,5,4,-1,No Prazo,5,Sim
+PED-20250098,2025-11-07,2025-11,DF,Centro-Oeste,Beleza & Saúde,Jadlog,373.59,57.69,12,10,-2,No Prazo,4,Sim
+PED-20250099,2025-10-29,2025-10,MG,Sudeste,Esporte & Lazer,Loggi Express,69.24,12.0,4,1,-3,No Prazo,5,Não
+PED-20250100,2025-11-17,2025-11,RJ,Sudeste,Automotivo,Correios SEDEX,543.71,38.21,2,1,-1,No Prazo,4,Sim
+PED-20250101,2025-01-02,2025-01,SP,Sudeste,Eletrônicos,Correios SEDEX,140.57,12.0,4,4,0,No Prazo,5,Sim
+PED-20250102,2025-08-21,2025-08,RJ,Sudeste,Informática,Loggi Express,553.8,52.9,2,1,-1,No Prazo,5,Sim
+PED-20250103,2025-08-06,2025-08,SP,Sudeste,Informática,Correios SEDEX,44.85,12.0,2,1,-1,No Prazo,5,Não
+PED-20250104,2025-03-26,2025-03,RS,Sul,Eletrônicos,Correios PAC,70.45,12.0,8,7,-1,No Prazo,5,Sim
+PED-20250105,2025-05-20,2025-05,RJ,Sudeste,Moda & Acessórios,Jadlog,170.38,12.0,8,8,0,No Prazo,4,Sim
+PED-20250106,2025-11-06,2025-11,RS,Sul,Esporte & Lazer,Loggi Express,754.61,96.66,5,9,4,Atrasado,2,Não
+PED-20250107,2025-01-11,2025-01,SP,Sudeste,Beleza & Saúde,Total Express,143.8,12.0,3,1,-2,No Prazo,5,Sim
+PED-20250108,2025-10-27,2025-10,GO,Centro-Oeste,Moda & Acessórios,Correios SEDEX,170.64,28.49,8,8,0,No Prazo,5,Sim
+PED-20250109,2025-06-14,2025-06,RJ,Sudeste,Esporte & Lazer,Loggi Express,109.97,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250110,2025-10-09,2025-10,GO,Centro-Oeste,Informática,Jadlog,647.01,77.9,8,7,-1,No Prazo,5,Sim
+PED-20250111,2025-09-21,2025-09,DF,Centro-Oeste,Automotivo,Jadlog,119.56,15.65,8,8,0,No Prazo,5,Sim
+PED-20250112,2025-09-13,2025-09,BA,Nordeste,Moda & Acessórios,Total Express,187.72,28.04,11,9,-2,No Prazo,5,Sim
+PED-20250113,2025-09-06,2025-09,BA,Nordeste,Moda & Acessórios,Jadlog,109.46,21.01,11,21,10,Atrasado,1,Não
+PED-20250114,2025-01-08,2025-01,RS,Sul,Moda & Acessórios,Total Express,130.18,13.42,6,8,2,Atrasado,1,Não
+PED-20250115,2025-09-13,2025-09,PR,Sul,Automotivo,Correios SEDEX,108.93,12.0,5,4,-1,No Prazo,5,Sim
+PED-20250116,2025-08-22,2025-08,SC,Sul,Esporte & Lazer,Correios SEDEX,290.0,35.73,4,2,-2,No Prazo,4,Sim
+PED-20250117,2025-06-24,2025-06,PA,Norte,Automotivo,Jadlog,51.32,12.0,19,20,1,Atrasado,2,Não
+PED-20250118,2025-09-08,2025-09,SP,Sudeste,Beleza & Saúde,Total Express,74.19,12.0,2,2,0,No Prazo,4,Sim
+PED-20250119,2025-08-22,2025-08,PE,Nordeste,Beleza & Saúde,Jadlog,450.05,78.19,13,11,-2,No Prazo,4,Sim
+PED-20250120,2025-01-23,2025-01,SP,Sudeste,Automotivo,Jadlog,123.26,12.0,6,6,0,No Prazo,4,Sim
+PED-20250121,2025-09-11,2025-09,MG,Sudeste,Automotivo,Correios SEDEX,116.74,12.0,2,1,-1,No Prazo,4,Não
+PED-20250122,2025-09-27,2025-09,RJ,Sudeste,Esporte & Lazer,Correios PAC,303.97,24.44,7,10,3,Atrasado,4,Sim
+PED-20250123,2025-08-29,2025-08,CE,Nordeste,Casa & Decoração,Correios PAC,137.53,24.75,13,20,7,Atrasado,1,Não
+PED-20250124,2025-07-14,2025-07,DF,Centro-Oeste,Automotivo,Total Express,110.11,17.7,7,7,0,No Prazo,5,Sim
+PED-20250125,2025-11-20,2025-11,RS,Sul,Eletrônicos,Correios SEDEX,51.17,12.0,5,2,-3,No Prazo,5,Sim
+PED-20250126,2025-08-16,2025-08,RS,Sul,Informática,Correios PAC,122.68,12.0,7,4,-3,No Prazo,4,Não
+PED-20250127,2025-07-11,2025-07,SC,Sul,Moda & Acessórios,Loggi Express,104.12,12.0,6,15,9,Atrasado,1,Não
+PED-20250128,2025-03-31,2025-03,RJ,Sudeste,Casa & Decoração,Correios SEDEX,163.08,14.48,2,2,0,No Prazo,4,Sim
+PED-20250129,2025-04-29,2025-04,RJ,Sudeste,Beleza & Saúde,Correios SEDEX,244.45,18.14,4,4,0,No Prazo,5,Sim
+PED-20250130,2025-05-28,2025-05,SP,Sudeste,Automotivo,Jadlog,396.48,32.38,9,6,-3,No Prazo,5,Sim
+PED-20250131,2025-11-24,2025-11,SP,Sudeste,Beleza & Saúde,Loggi Express,235.9,23.07,4,4,0,No Prazo,5,Sim
+PED-20250132,2025-02-24,2025-02,SP,Sudeste,Esporte & Lazer,Jadlog,289.21,25.16,5,4,-1,No Prazo,3,Não
+PED-20250133,2025-07-22,2025-07,RJ,Sudeste,Moda & Acessórios,Correios PAC,347.35,34.88,6,7,1,Atrasado,1,Não
+PED-20250134,2025-04-28,2025-04,PA,Norte,Automotivo,Loggi Express,120.27,29.38,14,18,4,Atrasado,1,Não
+PED-20250135,2025-11-18,2025-11,RJ,Sudeste,Informática,Correios SEDEX,43.64,12.0,2,1,-1,No Prazo,4,Sim
+PED-20250136,2025-03-09,2025-03,SP,Sudeste,Beleza & Saúde,Loggi Express,455.1,42.73,2,1,-1,No Prazo,5,Sim
+PED-20250137,2025-07-07,2025-07,SP,Sudeste,Casa & Decoração,Total Express,105.26,12.0,3,2,-1,No Prazo,5,Não
+PED-20250138,2025-06-23,2025-06,SP,Sudeste,Automotivo,Loggi Express,158.96,12.0,2,1,-1,No Prazo,5,Não
+PED-20250139,2025-10-13,2025-10,PR,Sul,Automotivo,Jadlog,225.93,18.23,8,15,7,Atrasado,1,Não
+PED-20250140,2025-05-15,2025-05,SP,Sudeste,Esporte & Lazer,Loggi Express,173.78,12.0,4,3,-1,No Prazo,4,Sim
+PED-20250141,2025-10-15,2025-10,SP,Sudeste,Eletrônicos,Total Express,171.62,15.43,3,1,-2,No Prazo,3,Não
+PED-20250142,2025-07-29,2025-07,SP,Sudeste,Esporte & Lazer,Loggi Express,310.84,23.68,2,1,-1,No Prazo,5,Sim
+PED-20250143,2025-10-03,2025-10,DF,Centro-Oeste,Eletrônicos,Correios SEDEX,720.0,106.26,6,5,-1,No Prazo,5,Não
+PED-20250144,2025-10-28,2025-10,RJ,Sudeste,Beleza & Saúde,Jadlog,213.59,19.27,9,9,0,No Prazo,5,Não
+PED-20250145,2025-05-24,2025-05,MG,Sudeste,Beleza & Saúde,Jadlog,152.61,12.47,4,2,-2,No Prazo,5,Não
+PED-20250146,2025-02-20,2025-02,SP,Sudeste,Automotivo,Loggi Express,309.39,20.55,3,2,-1,No Prazo,5,Sim
+PED-20250147,2025-02-16,2025-02,RJ,Sudeste,Eletrônicos,Jadlog,320.92,21.19,9,6,-3,No Prazo,5,Sim
+PED-20250148,2025-04-16,2025-04,AM,Norte,Casa & Decoração,Total Express,50.57,12.16,12,10,-2,No Prazo,3,Não
+PED-20250149,2025-03-17,2025-03,PR,Sul,Casa & Decoração,Loggi Express,47.31,12.0,3,1,-2,No Prazo,4,Sim
+PED-20250150,2025-02-26,2025-02,RS,Sul,Automotivo,Correios SEDEX,207.6,24.81,3,9,6,Atrasado,2,Não
+PED-20250151,2025-03-31,2025-03,CE,Nordeste,Moda & Acessórios,Correios PAC,265.68,45.19,13,20,7,Atrasado,1,Não
+PED-20250152,2025-07-05,2025-07,GO,Centro-Oeste,Esporte & Lazer,Jadlog,428.3,58.57,12,12,0,No Prazo,4,Não
+PED-20250153,2025-06-04,2025-06,SP,Sudeste,Eletrônicos,Total Express,156.36,12.0,4,1,-3,No Prazo,4,Sim
+PED-20250154,2025-02-25,2025-02,PA,Norte,Esporte & Lazer,Jadlog,136.53,25.13,18,18,0,No Prazo,5,Sim
+PED-20250155,2025-02-03,2025-02,MG,Sudeste,Beleza & Saúde,Correios SEDEX,204.71,16.22,2,1,-1,No Prazo,4,Sim
+PED-20250156,2025-09-16,2025-09,BA,Nordeste,Moda & Acessórios,Jadlog,155.06,30.43,15,12,-3,No Prazo,5,Sim
+PED-20250157,2025-04-21,2025-04,RJ,Sudeste,Automotivo,Total Express,152.84,12.31,4,2,-2,No Prazo,4,Não
+PED-20250158,2025-02-18,2025-02,BA,Nordeste,Esporte & Lazer,Jadlog,158.21,24.99,13,12,-1,No Prazo,3,Sim
+PED-20250159,2025-02-16,2025-02,PA,Norte,Esporte & Lazer,Correios PAC,439.46,113.34,15,17,2,Atrasado,1,Não
+PED-20250160,2025-01-31,2025-01,BA,Nordeste,Casa & Decoração,Total Express,200.96,31.41,10,10,0,No Prazo,5,Sim
+PED-20250161,2025-01-27,2025-01,RJ,Sudeste,Automotivo,Jadlog,67.38,12.0,6,5,-1,No Prazo,5,Sim
+PED-20250162,2025-04-25,2025-04,MG,Sudeste,Casa & Decoração,Jadlog,232.31,15.94,4,3,-1,No Prazo,5,Sim
+PED-20250163,2025-10-15,2025-10,SP,Sudeste,Casa & Decoração,Jadlog,192.0,16.97,8,5,-3,No Prazo,4,Sim
+PED-20250164,2025-01-15,2025-01,MG,Sudeste,Informática,Loggi Express,620.68,62.6,2,1,-1,No Prazo,4,Sim
+PED-20250165,2025-10-17,2025-10,MG,Sudeste,Casa & Decoração,Correios SEDEX,319.67,21.63,4,5,1,Atrasado,3,Não
+PED-20250166,2025-08-21,2025-08,SP,Sudeste,Esporte & Lazer,Jadlog,182.72,16.97,6,5,-1,No Prazo,5,Não
+PED-20250167,2025-02-13,2025-02,SC,Sul,Beleza & Saúde,Total Express,431.76,49.09,3,1,-2,No Prazo,5,Sim
+PED-20250168,2025-09-06,2025-09,SP,Sudeste,Informática,Jadlog,290.2,21.08,8,7,-1,No Prazo,5,Sim
+PED-20250169,2025-02-26,2025-02,RJ,Sudeste,Moda & Acessórios,Jadlog,53.25,12.0,6,6,0,No Prazo,5,Sim
+PED-20250170,2025-11-03,2025-11,CE,Nordeste,Casa & Decoração,Jadlog,419.4,85.4,11,16,5,Atrasado,2,Não
+PED-20250171,2025-05-29,2025-05,MG,Sudeste,Automotivo,Loggi Express,119.54,12.0,3,11,8,Atrasado,1,Não
+PED-20250172,2025-04-28,2025-04,PE,Nordeste,Esporte & Lazer,Total Express,390.49,63.61,10,11,1,Atrasado,1,Não
+PED-20250173,2025-10-22,2025-10,SP,Sudeste,Eletrônicos,Loggi Express,162.46,12.28,4,4,0,No Prazo,5,Sim
+PED-20250174,2025-11-13,2025-11,RJ,Sudeste,Moda & Acessórios,Correios SEDEX,275.25,18.59,4,3,-1,No Prazo,3,Não
+PED-20250175,2025-10-29,2025-10,RJ,Sudeste,Casa & Decoração,Jadlog,340.27,33.63,7,7,0,No Prazo,5,Não
+PED-20250176,2025-03-28,2025-03,SP,Sudeste,Casa & Decoração,Loggi Express,64.28,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250177,2025-06-29,2025-06,SP,Sudeste,Automotivo,Loggi Express,80.17,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250178,2025-04-01,2025-04,CE,Nordeste,Casa & Decoração,Correios PAC,225.2,41.1,16,16,0,No Prazo,5,Não
+PED-20250179,2025-06-15,2025-06,RS,Sul,Informática,Total Express,122.69,12.69,5,2,-3,No Prazo,5,Sim
+PED-20250180,2025-10-30,2025-10,SP,Sudeste,Automotivo,Loggi Express,120.4,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250181,2025-05-27,2025-05,SP,Sudeste,Eletrônicos,Loggi Express,64.58,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250182,2025-10-11,2025-10,MG,Sudeste,Esporte & Lazer,Total Express,144.82,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250183,2025-08-19,2025-08,SP,Sudeste,Casa & Decoração,Correios PAC,229.17,23.67,4,3,-1,No Prazo,5,Sim
+PED-20250184,2025-01-21,2025-01,PE,Nordeste,Informática,Correios SEDEX,358.89,60.98,9,9,0,No Prazo,4,Sim
+PED-20250185,2025-05-25,2025-05,SP,Sudeste,Moda & Acessórios,Loggi Express,285.25,26.0,4,3,-1,No Prazo,4,Sim
+PED-20250186,2025-02-03,2025-02,SP,Sudeste,Informática,Loggi Express,109.59,12.0,3,10,7,Atrasado,2,Não
+PED-20250187,2025-03-18,2025-03,RJ,Sudeste,Informática,Total Express,767.54,77.27,3,6,3,Atrasado,3,Não
+PED-20250188,2025-03-08,2025-03,RJ,Sudeste,Informática,Jadlog,134.03,12.0,8,5,-3,No Prazo,4,Sim
+PED-20250189,2025-03-07,2025-03,SP,Sudeste,Automotivo,Loggi Express,285.26,24.06,2,2,0,No Prazo,4,Sim
+PED-20250190,2025-04-20,2025-04,MG,Sudeste,Moda & Acessórios,Correios SEDEX,86.3,12.0,3,3,0,No Prazo,5,Não
+PED-20250191,2025-06-01,2025-06,SP,Sudeste,Casa & Decoração,Correios PAC,441.63,39.96,4,1,-3,No Prazo,5,Não
+PED-20250192,2025-11-02,2025-11,SP,Sudeste,Beleza & Saúde,Correios SEDEX,35.0,12.0,4,2,-2,No Prazo,5,Não
+PED-20250193,2025-08-13,2025-08,SP,Sudeste,Automotivo,Correios SEDEX,82.28,12.0,2,1,-1,No Prazo,5,Sim
+PED-20250194,2025-04-30,2025-04,SP,Sudeste,Automotivo,Jadlog,107.2,12.0,8,8,0,No Prazo,4,Sim
+PED-20250195,2025-08-14,2025-08,MG,Sudeste,Informática,Total Express,325.7,27.4,4,4,0,No Prazo,5,Sim
+PED-20250196,2025-11-06,2025-11,SP,Sudeste,Casa & Decoração,Correios SEDEX,250.85,22.49,2,1,-1,No Prazo,5,Não
+PED-20250197,2025-09-22,2025-09,MG,Sudeste,Beleza & Saúde,Correios PAC,123.18,12.0,4,2,-2,No Prazo,5,Não
+PED-20250198,2025-02-16,2025-02,SP,Sudeste,Casa & Decoração,Jadlog,458.67,46.43,5,4,-1,No Prazo,5,Sim
+PED-20250199,2025-07-11,2025-07,RS,Sul,Esporte & Lazer,Total Express,47.28,12.0,4,1,-3,No Prazo,3,Sim
+PED-20250200,2025-03-16,2025-03,MG,Sudeste,Eletrônicos,Loggi Express,302.43,27.78,2,10,8,Atrasado,2,Não
+PED-20250201,2025-08-18,2025-08,SP,Sudeste,Informática,Jadlog,121.78,12.0,8,10,2,Atrasado,3,Sim
+PED-20250202,2025-11-08,2025-11,SP,Sudeste,Casa & Decoração,Total Express,109.19,12.0,4,9,5,Atrasado,2,Não
+PED-20250203,2025-11-24,2025-11,SP,Sudeste,Casa & Decoração,Jadlog,35.0,12.0,8,5,-3,No Prazo,3,Não
+PED-20250204,2025-11-20,2025-11,SP,Sudeste,Beleza & Saúde,Correios PAC,255.96,19.36,8,6,-2,No Prazo,5,Sim
+PED-20250205,2025-10-20,2025-10,DF,Centro-Oeste,Moda & Acessórios,Correios SEDEX,191.38,26.42,8,10,2,Atrasado,3,Não
+PED-20250206,2025-09-17,2025-09,SP,Sudeste,Beleza & Saúde,Total Express,195.94,12.88,2,2,0,No Prazo,5,Sim
+PED-20250207,2025-01-09,2025-01,GO,Centro-Oeste,Moda & Acessórios,Loggi Express,619.03,74.08,7,6,-1,No Prazo,5,Sim
+PED-20250208,2025-06-20,2025-06,SC,Sul,Eletrônicos,Total Express,470.01,45.56,4,13,9,Atrasado,2,Não
+PED-20250209,2025-09-03,2025-09,SP,Sudeste,Automotivo,Jadlog,196.73,13.09,9,7,-2,No Prazo,5,Não
+PED-20250210,2025-05-31,2025-05,SP,Sudeste,Esporte & Lazer,Correios PAC,35.0,12.0,5,9,4,Atrasado,1,Não
+PED-20250211,2025-07-23,2025-07,SP,Sudeste,Moda & Acessórios,Total Express,78.22,12.0,4,2,-2,No Prazo,5,Não
+PED-20250212,2025-05-20,2025-05,MG,Sudeste,Eletrônicos,Loggi Express,195.2,19.44,2,2,0,No Prazo,5,Não
+PED-20250213,2025-04-06,2025-04,SP,Sudeste,Esporte & Lazer,Loggi Express,110.91,12.0,4,3,-1,No Prazo,5,Sim
+PED-20250214,2025-08-06,2025-08,SC,Sul,Automotivo,Correios PAC,268.85,28.84,6,4,-2,No Prazo,5,Sim
+PED-20250215,2025-06-01,2025-06,RJ,Sudeste,Eletrônicos,Loggi Express,51.9,12.0,3,3,0,No Prazo,4,Sim
+PED-20250216,2025-06-30,2025-06,BA,Nordeste,Esporte & Lazer,Correios PAC,83.83,15.02,15,14,-1,No Prazo,3,Não
+PED-20250217,2025-11-23,2025-11,SP,Sudeste,Eletrônicos,Correios PAC,183.15,18.7,7,5,-2,No Prazo,5,Sim
+PED-20250218,2025-01-18,2025-01,SP,Sudeste,Beleza & Saúde,Jadlog,173.83,13.64,5,11,6,Atrasado,1,Não
+PED-20250219,2025-03-20,2025-03,MG,Sudeste,Eletrônicos,Total Express,151.73,12.41,4,3,-1,No Prazo,4,Sim
+PED-20250220,2025-07-07,2025-07,SP,Sudeste,Casa & Decoração,Total Express,176.61,13.07,4,3,-1,No Prazo,5,Sim
+PED-20250221,2025-09-13,2025-09,SP,Sudeste,Informática,Correios SEDEX,233.52,17.39,4,1,-3,No Prazo,5,Sim
+PED-20250222,2025-11-10,2025-11,RJ,Sudeste,Esporte & Lazer,Correios SEDEX,321.4,23.14,3,3,0,No Prazo,4,Sim
+PED-20250223,2025-03-30,2025-03,RJ,Sudeste,Eletrônicos,Jadlog,139.41,13.44,9,6,-3,No Prazo,5,Não
+PED-20250224,2025-02-03,2025-02,RJ,Sudeste,Moda & Acessórios,Loggi Express,382.1,35.33,3,1,-2,No Prazo,5,Não
+PED-20250225,2025-07-05,2025-07,PR,Sul,Informática,Correios SEDEX,58.72,12.0,4,8,4,Atrasado,1,Não
+PED-20250226,2025-07-04,2025-07,RJ,Sudeste,Esporte & Lazer,Correios PAC,165.74,15.94,8,8,0,No Prazo,5,Sim
+PED-20250227,2025-02-03,2025-02,CE,Nordeste,Beleza & Saúde,Correios PAC,92.28,15.69,13,21,8,Atrasado,1,Não
+PED-20250228,2025-02-07,2025-02,RS,Sul,Automotivo,Total Express,197.65,20.26,4,1,-3,No Prazo,5,Não
+PED-20250229,2025-10-10,2025-10,SP,Sudeste,Moda & Acessórios,Correios SEDEX,228.4,18.57,2,1,-1,No Prazo,5,Não
+PED-20250230,2025-09-23,2025-09,CE,Nordeste,Eletrônicos,Correios PAC,368.99,56.76,12,15,3,Atrasado,2,Não
+PED-20250231,2025-05-26,2025-05,SP,Sudeste,Moda & Acessórios,Total Express,80.69,12.0,2,1,-1,No Prazo,4,Sim
+PED-20250232,2025-09-15,2025-09,SP,Sudeste,Beleza & Saúde,Correios PAC,96.44,12.0,9,19,10,Atrasado,1,Não
+PED-20250233,2025-06-22,2025-06,SC,Sul,Informática,Total Express,130.86,12.0,3,1,-2,No Prazo,4,Não
+PED-20250234,2025-05-16,2025-05,SP,Sudeste,Automotivo,Total Express,281.16,24.95,2,2,0,No Prazo,4,Sim
+PED-20250235,2025-05-29,2025-05,SP,Sudeste,Informática,Total Express,378.62,28.74,3,3,0,No Prazo,5,Sim
+PED-20250236,2025-08-14,2025-08,SP,Sudeste,Eletrônicos,Correios SEDEX,122.85,12.0,4,2,-2,No Prazo,4,Sim
+PED-20250237,2025-06-26,2025-06,PR,Sul,Automotivo,Loggi Express,403.77,42.7,6,12,6,Atrasado,1,Não
+PED-20250238,2025-03-04,2025-03,SP,Sudeste,Casa & Decoração,Jadlog,315.95,21.44,6,4,-2,No Prazo,5,Sim
+PED-20250239,2025-08-03,2025-08,SP,Sudeste,Esporte & Lazer,Total Express,183.26,17.69,2,1,-1,No Prazo,5,Não
+PED-20250240,2025-04-08,2025-04,RJ,Sudeste,Informática,Loggi Express,282.34,23.7,2,2,0,No Prazo,3,Não
+PED-20250241,2025-07-21,2025-07,SP,Sudeste,Eletrônicos,Correios PAC,184.44,13.39,8,6,-2,No Prazo,5,Sim
+PED-20250242,2025-09-11,2025-09,SP,Sudeste,Eletrônicos,Loggi Express,914.45,89.51,4,1,-3,No Prazo,4,Sim
+PED-20250243,2025-07-26,2025-07,GO,Centro-Oeste,Moda & Acessórios,Loggi Express,522.39,73.69,7,8,1,Atrasado,1,Não
+PED-20250244,2025-02-07,2025-02,PR,Sul,Beleza & Saúde,Loggi Express,240.73,29.19,6,5,-1,No Prazo,5,Sim
+PED-20250245,2025-03-07,2025-03,MG,Sudeste,Beleza & Saúde,Correios PAC,68.58,12.0,4,3,-1,No Prazo,4,Sim
+PED-20250246,2025-11-05,2025-11,GO,Centro-Oeste,Casa & Decoração,Correios SEDEX,559.16,59.57,8,5,-3,No Prazo,4,Não
+PED-20250247,2025-09-23,2025-09,RJ,Sudeste,Automotivo,Jadlog,854.19,65.87,7,5,-2,No Prazo,5,Sim
+PED-20250248,2025-11-12,2025-11,SP,Sudeste,Casa & Decoração,Jadlog,230.57,19.44,9,8,-1,No Prazo,5,Sim
+PED-20250249,2025-06-03,2025-06,BA,Nordeste,Esporte & Lazer,Total Express,285.42,44.1,11,10,-1,No Prazo,4,Sim
+PED-20250250,2025-06-07,2025-06,SP,Sudeste,Esporte & Lazer,Total Express,36.29,12.0,2,1,-1,No Prazo,5,Não
+PED-20250251,2025-10-23,2025-10,PR,Sul,Automotivo,Total Express,61.76,12.0,4,4,0,No Prazo,5,Sim
+PED-20250252,2025-03-17,2025-03,SP,Sudeste,Beleza & Saúde,Jadlog,138.45,12.0,9,6,-3,No Prazo,5,Sim
+PED-20250253,2025-07-31,2025-07,RJ,Sudeste,Esporte & Lazer,Correios SEDEX,276.69,27.37,2,2,0,No Prazo,5,Não
+PED-20250254,2025-09-23,2025-09,MG,Sudeste,Eletrônicos,Correios SEDEX,148.09,12.59,2,2,0,No Prazo,5,Sim
+PED-20250255,2025-09-30,2025-09,SP,Sudeste,Casa & Decoração,Jadlog,84.68,12.0,6,5,-1,No Prazo,3,Sim
+PED-20250256,2025-10-13,2025-10,SP,Sudeste,Casa & Decoração,Loggi Express,229.48,21.77,3,2,-1,No Prazo,5,Não
+PED-20250257,2025-06-12,2025-06,SP,Sudeste,Informática,Jadlog,164.1,12.39,7,6,-1,No Prazo,5,Sim
+PED-20250258,2025-07-22,2025-07,SP,Sudeste,Beleza & Saúde,Jadlog,181.79,13.75,6,4,-2,No Prazo,4,Sim
+PED-20250259,2025-06-27,2025-06,SP,Sudeste,Informática,Correios PAC,152.22,12.0,7,7,0,No Prazo,5,Não
+PED-20250260,2025-05-20,2025-05,SP,Sudeste,Moda & Acessórios,Total Express,181.41,13.35,2,12,10,Atrasado,1,Sim
+PED-20250261,2025-11-23,2025-11,MG,Sudeste,Beleza & Saúde,Correios SEDEX,404.47,31.23,2,9,7,Atrasado,1,Não
+PED-20250262,2025-01-03,2025-01,RJ,Sudeste,Informática,Correios SEDEX,35.0,12.0,2,2,0,No Prazo,5,Sim
+PED-20250263,2025-05-27,2025-05,SP,Sudeste,Moda & Acessórios,Loggi Express,198.03,17.84,2,1,-1,No Prazo,3,Sim
+PED-20250264,2025-03-31,2025-03,RJ,Sudeste,Informática,Correios PAC,138.99,14.09,7,5,-2,No Prazo,5,Sim
+PED-20250265,2025-09-11,2025-09,RS,Sul,Automotivo,Jadlog,129.64,16.05,7,6,-1,No Prazo,5,Sim
+PED-20250266,2025-02-24,2025-02,PR,Sul,Beleza & Saúde,Total Express,156.77,19.51,5,5,0,No Prazo,5,Sim
+PED-20250267,2025-05-20,2025-05,SP,Sudeste,Beleza & Saúde,Jadlog,103.76,12.0,5,4,-1,No Prazo,5,Sim
+PED-20250268,2025-01-08,2025-01,SP,Sudeste,Moda & Acessórios,Correios SEDEX,102.17,12.0,3,1,-2,No Prazo,5,Não
+PED-20250269,2025-09-21,2025-09,SC,Sul,Esporte & Lazer,Jadlog,227.08,20.26,8,10,2,Atrasado,3,Sim
+PED-20250270,2025-01-04,2025-01,SP,Sudeste,Moda & Acessórios,Correios SEDEX,82.71,12.0,3,3,0,No Prazo,5,Não
+PED-20250271,2025-10-21,2025-10,PR,Sul,Moda & Acessórios,Total Express,191.05,21.9,3,2,-1,No Prazo,5,Sim
+PED-20250272,2025-06-07,2025-06,RS,Sul,Eletrônicos,Jadlog,193.31,22.14,7,6,-1,No Prazo,5,Sim
+PED-20250273,2025-11-11,2025-11,SP,Sudeste,Moda & Acessórios,Loggi Express,55.4,12.0,2,1,-1,No Prazo,4,Sim
+PED-20250274,2025-08-01,2025-08,BA,Nordeste,Beleza & Saúde,Loggi Express,516.49,97.59,11,9,-2,No Prazo,5,Não
+PED-20250275,2025-09-27,2025-09,SP,Sudeste,Beleza & Saúde,Correios PAC,385.77,25.89,7,6,-1,No Prazo,5,Sim
+PED-20250276,2025-09-16,2025-09,RS,Sul,Eletrônicos,Total Express,52.48,12.0,4,2,-2,No Prazo,5,Não
+PED-20250277,2025-04-16,2025-04,MG,Sudeste,Esporte & Lazer,Correios PAC,52.47,12.0,9,6,-3,No Prazo,3,Não
+PED-20250278,2025-03-09,2025-03,SC,Sul,Eletrônicos,Jadlog,115.1,12.42,10,7,-3,No Prazo,5,Sim
+PED-20250279,2025-07-22,2025-07,PE,Nordeste,Moda & Acessórios,Correios PAC,308.49,53.76,13,11,-2,No Prazo,4,Sim
+PED-20250280,2025-10-05,2025-10,RJ,Sudeste,Moda & Acessórios,Correios PAC,160.75,16.63,4,1,-3,No Prazo,5,Sim
+PED-20250281,2025-04-03,2025-04,SP,Sudeste,Moda & Acessórios,Jadlog,665.74,52.58,5,5,0,No Prazo,5,Não
+PED-20250282,2025-07-12,2025-07,SP,Sudeste,Esporte & Lazer,Jadlog,253.91,22.89,4,2,-2,No Prazo,4,Sim
+PED-20250283,2025-07-21,2025-07,AM,Norte,Casa & Decoração,Total Express,70.99,19.01,13,11,-2,No Prazo,5,Não
+PED-20250284,2025-10-06,2025-10,SP,Sudeste,Moda & Acessórios,Jadlog,175.13,12.94,7,5,-2,No Prazo,4,Sim
+PED-20250285,2025-02-27,2025-02,SP,Sudeste,Moda & Acessórios,Correios SEDEX,56.87,12.0,2,2,0,No Prazo,5,Não
+PED-20250286,2025-04-16,2025-04,RS,Sul,Eletrônicos,Correios SEDEX,234.79,24.02,3,4,1,Atrasado,2,Não
+PED-20250287,2025-05-06,2025-05,SP,Sudeste,Automotivo,Correios PAC,470.29,34.51,9,17,8,Atrasado,1,Não
+PED-20250288,2025-03-13,2025-03,SP,Sudeste,Automotivo,Correios PAC,455.24,43.99,8,6,-2,No Prazo,4,Não
+PED-20250289,2025-11-03,2025-11,RJ,Sudeste,Moda & Acessórios,Total Express,210.47,21.77,3,1,-2,No Prazo,5,Sim
+PED-20250290,2025-05-21,2025-05,SP,Sudeste,Esporte & Lazer,Loggi Express,35.15,12.0,2,1,-1,No Prazo,4,Sim
+PED-20250291,2025-06-26,2025-06,SP,Sudeste,Esporte & Lazer,Correios PAC,64.56,12.0,9,8,-1,No Prazo,5,Sim
+PED-20250292,2025-04-05,2025-04,SP,Sudeste,Moda & Acessórios,Jadlog,239.29,18.19,8,6,-2,No Prazo,5,Não
+PED-20250293,2025-01-30,2025-01,PR,Sul,Automotivo,Jadlog,238.19,25.69,10,10,0,No Prazo,5,Sim
+PED-20250294,2025-04-15,2025-04,RS,Sul,Casa & Decoração,Loggi Express,52.47,12.0,5,5,0,No Prazo,4,Sim
+PED-20250295,2025-01-27,2025-01,PR,Sul,Informática,Correios SEDEX,243.45,30.11,5,2,-3,No Prazo,5,Sim
+PED-20250296,2025-10-14,2025-10,RJ,Sudeste,Automotivo,Total Express,61.1,12.0,2,1,-1,No Prazo,5,Não
+PED-20250297,2025-03-02,2025-03,SP,Sudeste,Casa & Decoração,Correios SEDEX,130.46,12.0,4,2,-2,No Prazo,5,Sim
+PED-20250298,2025-07-14,2025-07,PR,Sul,Moda & Acessórios,Loggi Express,192.03,18.32,6,5,-1,No Prazo,5,Sim
+PED-20250299,2025-02-20,2025-02,RS,Sul,Esporte & Lazer,Jadlog,59.58,12.0,11,10,-1,No Prazo,4,Sim
+PED-20250300,2025-10-16,2025-10,SC,Sul,Esporte & Lazer,Correios PAC,126.44,12.0,7,4,-3,No Prazo,5,Não
